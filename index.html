@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>student portal</title>
+</head>
+<body>
+    <div class="form-wrapper">
+        <form>
+    <h2>Register New Student</h2>
+
+    <label for="student-name">Student Name:</label><br>
+    <input type="text" id="student-name" name="student-name"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label for="course">Course:</label><br>
+    <select id="course" name="course">
+        <option value="">Select Course</option>
+        <option value="cs">Computer Science</option>
+        <option value="it">Information Technology</option>
+        <option value="me">Mechanical</option>
+        <option value="ee">Electrical</option>
+    </select><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label><br>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label><br>
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label><br><br>
+
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob"><br><br>
+
+    <input type="submit" value="Register">
+</form>
+    </div>
+    <div class="recentlyregistered">
+        <table>
+            <caption class="caption">RECENTLY REGISTERED</caption>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>email</th>
+                    <th>complestion status</th>
+                </tr>
+            </thead>
+            <tbody>
+    <tr>
+        <td>1</td>
+        <td>Rahul Sharma</td>
+        <td>rahul.sharma@example.com</td>
+        <td>Completed</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Ananya Verma</td>
+        <td>ananya.verma@example.com</td>
+        <td>Pending</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Amit Singh</td>
+        <td>amit.singh@example.com</td>
+        <td>Completed</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Pooja Mehta</td>
+        <td>pooja.mehta@example.com</td>
+        <td>In Progress</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Rohit Kumar</td>
+        <td>rohit.kumar@example.com</td>
+        <td>Pending</td>
+    </tr>
+</tbody>
+
+        </table>
+    </div>
+</body>
+</html>
